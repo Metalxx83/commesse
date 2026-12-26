@@ -1,0 +1,11 @@
+COMMESSE - app per iPhone (ore, commesse, impegni, spese)
+
+Per usarla serve un indirizzo https che contenga TUTTI i file di questa cartella, nello stesso livello.
+Aprila in Safari, poi Condividi > Aggiungi alla schermata Home, e usala da quell'icona.
+
+I dati restano nel telefono: questi file non ne contengono.
+Se elimini l'icona o cambi indirizzo i dati non seguono: fai prima un backup e poi ripristinalo.
+
+Per pubblicare una versione nuova: sostituisci i file. In sw.js deve cambiare il numero di VERSIONE.
+
+Librerie incluse: SheetJS (Apache 2.0), jsPDF e jsPDF-AutoTable (MIT).
